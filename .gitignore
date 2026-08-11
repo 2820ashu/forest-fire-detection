@@ -1,0 +1,20 @@
+# Datasets (downloaded via Roboflow at runtime)
+fire-and-smoke-detection-*/
+*.zip
+
+# Model weights / training runs (large binaries — track via Git LFS or releases instead)
+runs/
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
